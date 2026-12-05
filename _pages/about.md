@@ -29,6 +29,7 @@ In addition, I am currently applying to Ph.D. programs in Computer Science, Data
 
 
 ## Professional Service
+* Conference Reviewer: ICML 2027
 * Conference Reviewer: ICLR 2027
 * Conference Reviewer: NeurIPS 2026
 * Conference Reviewer: KDD 2026
